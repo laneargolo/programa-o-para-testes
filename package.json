@@ -1,0 +1,17 @@
+{
+  "name": "desafio-10-05",
+  "version": "1.0.0",
+  "main": "index.js",
+  
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  
+  "directories": {
+    "test": "test"
+  }
+  
+}
